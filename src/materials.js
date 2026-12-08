@@ -220,10 +220,9 @@ export function buildMainTrials(listId) {
     (row) => toTrial(row, "main")
   );
 
-  // Load fillers
-  const fillers = fillerRows.map(
-    (row) => toTrial(row, "main")
-  );
+  // Randomly select fillers
+  const fillers = _.sampleSize(fillerRows, config.nFillers)
+    .map((row) => toTrial(row, "main"));
 
   // Randomize experimental items with condition constraint
   const shuffledItems = shuffleWithConditionConstraint(
