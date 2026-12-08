@@ -25,16 +25,6 @@ export default {
   // Shuffle the critical items and remaining fillers.
   shuffleTrials: false,
 
-  // Question asked after each sentence. If an item has its own `question`/`options`
-  // columns in the materials CSV, those are used instead. Set enabled: false to go
-  // straight to the next sentence after "Done Reading" (unless the item has a question).
-  question: {
-    enabled: true,
-    prompt:
-      "Please indicate whether the sentence was OK or whether you think it contained an error.",
-    options: ["I noticed an error", "Not sure", "Sentence was OK"],
-  },
-
   // Browser-check screen shown after consent. The MoTR window and word boxes are defined in
   // CSS pixels, so browser zoom changes their size on screen; the check asks participants
   // to set the zoom to 100% and blocks until they do (zoom is estimated from
