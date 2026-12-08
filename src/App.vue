@@ -239,18 +239,6 @@
         After reading each sentence, you will be asked two questions
         about it.
       </p>
-    
-        
-        In this study, you will listen to some sentences. <b>Feel free to go back and re-listen to any part of the sentence</b> by dragging the audio player. 
-        Take as much time as you need on any sentence — there is no rush! 
-        When you are done reading, click the <b>Done Reading</b> button.
-      </p>
-      </div>
-
-      
-       <p>
-        After listening to each sentence, you will be asked two questions about it.
-      </p>
       
    
     
