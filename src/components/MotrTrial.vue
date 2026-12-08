@@ -130,28 +130,74 @@
 
       <div style="height: 75px"></div>
 
-      <!-- Comprehension question -->
-      <div>
-        <div v-if="!reading && question" class="userInput">
-          <p>{{ question.prompt }}</p>
-
-          <MultipleChoiceInput
-            :response.sync="$magpie.measurements.response"
-            :options="question.options"
-          />
+     
+      
+      
+      <!-- Grammar and meaning ratings -->
+      <div v-if="!reading" class="ratings">
+      
+        <div class="rating-question">
+          <p>
+            <b>How grammatically correct does this sentence sound to you?</b>
+          </p>
+      
+          <div class="scale-labels">
+            <span>Not at all well-formed</span>
+            <span>Completely well-formed</span>
+          </div>
+      
+          <div class="scale">
+            <label
+              v-for="n in 7"
+              :key="'grammar-' + n"
+            >
+              <input
+                v-model.number="grammarRating"
+                type="radio"
+                :value="n"
+              >
+              {{ n }}
+            </label>
+          </div>
         </div>
+      
+        <div class="rating-question">
+          <p>
+            <b>How much sense does this sentence make to you?</b>
+          </p>
+      
+          <div class="scale-labels">
+            <span>Makes no sense at all</span>
+            <span>Makes complete sense</span>
+          </div>
+      
+          <div class="scale">
+            <label
+              v-for="n in 7"
+              :key="'meaning-' + n"
+            >
+              <input
+                v-model.number="meaningRating"
+                type="radio"
+                :value="n"
+              >
+              {{ n }}
+            </label>
+          </div>
+        </div>
+      
+        <button
+          :disabled="grammarRating === null ||
+                     meaningRating === null"
+          @click="finishTrial"
+        >
+          Next
+        </button>
+      
       </div>
-
-      <!-- Next trial -->
-      <button
-        v-if="!reading && question && $magpie.measurements.response"
-        @click="finishTrial"
-      >
-        Next Trial
-      </button>
-
+      
     </div>
-  </div>
+   </div>
 </template>
 
 <script>
@@ -188,6 +234,10 @@ export default {
 
   data() {
     return {
+      grammarRating: null,
+      meaningRating: null,
+     
+      
       /*
        * reading = whether the reading/question screen is active.
        * started = whether the participant has clicked the green start button.
@@ -230,24 +280,7 @@ export default {
       return this.trial.text.split(/\s+/);
     },
 
-    /** Per-item question if present in the materials, else the default from config. */
-    question() {
-      if (this.trial.question) {
-        return {
-          prompt: this.trial.question,
-          options: this.trial.options || []
-        };
-      }
-
-      if (config.question.enabled) {
-        return {
-          prompt: config.question.prompt,
-          options: config.question.options
-        };
-      }
-
-      return null;
-    },
+    
   },
 
   mounted() {
@@ -279,18 +312,6 @@ export default {
   },
 
   methods: {
-
-    isCorrectResponse(response) {
-      const correct = String(
-        this.trial.correct || ""
-      ).trim().toUpperCase();
-
-      if (correct === "BOTH" || correct === "NA") {
-        return true;
-      }
-
-      return response === correct;
-    },
 
     cursorEl() {
       return this.$el.querySelector(".oval-cursor");
@@ -639,25 +660,28 @@ export default {
     },
 
     finishTrial() {
-      const response =
-        this.$magpie.measurements.response || null;
 
-      const isCorrect = response
-        ? this.isCorrectResponse(response)
-        : null;
-
+      // Require both ratings
+      if (
+        this.grammarRating === null ||
+        this.meaningRating === null
+      ) {
+        return;
+      }
+    
       this.$magpie.addTrialData({
         ...this.baseRow(),
-
+    
         TrialId: this.index,
         TrialType: "trial",
         Phase: this.trial.phase,
         TrialText: this.trial.text,
-
-        userResponse: response,
-        correctResponse: this.trial.correct,
-        isCorrect: isCorrect,
-
+    
+        // Grammar and meaning ratings
+        grammarRating: this.grammarRating,
+        meaningRating: this.meaningRating,
+    
+        // Reading and experiment information
         readingTime: this.readingTime,
         ListId: this.listId,
         zoomPercent: zoomPercent(),
@@ -665,11 +689,11 @@ export default {
         windowInnerWidth: window.innerWidth,
         windowInnerHeight: window.innerHeight,
       });
-
+    
       if (config.submitEachTrial) {
         this.submitTrial();
       }
-
+    
       this.$emit("done");
     },
 
@@ -912,5 +936,36 @@ button {
   border-radius: 50%;
 }
 
+/* Grammar and meaning rating scales */
+
+.ratings {
+  margin: 40px auto;
+  width: 90%;
+  max-width: 700px;
+  text-align: center;
+}
+
+.rating-question {
+  margin: 40px auto;
+  max-width: 700px;
+}
+
+.scale {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+}
+
+.scale label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.scale-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
 
 </style>
