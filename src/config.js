@@ -16,7 +16,10 @@ export default {
   defaultList: "random",
 
   // Number of items from materials/practice.csv to show before the main trials (0 = none).
-  nPractice: 4,
+  nPractice: 2,
+
+  // nomber of fillers from matrials/fillers.csv to appear in total in the experiment
+  nFillers: 35,
 
   // Number of fillers (taken from the top of materials/fillers.csv) that are always shown
   // first, unshuffled, so participants warm up on easy sentences.
