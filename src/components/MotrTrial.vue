@@ -155,6 +155,7 @@
                 v-model.number="grammarRating"
                 type="radio"
                 :value="n"
+                @change="recordGrammarResponse"
               >
               {{ n }}
             </label>
@@ -180,6 +181,7 @@
                 v-model.number="meaningRating"
                 type="radio"
                 :value="n"
+                @change="recordMeaningResponse"
               >
               {{ n }}
             </label>
@@ -236,6 +238,13 @@ export default {
     return {
       grammarRating: null,
       meaningRating: null,
+
+      // Rating response times
+      ratingStart: null,
+      grammarResponseTime: null,
+      meaningResponseTime: null,
+      grammarFinalResponseTime: null,
+      meaningFinalResponseTime: null,
      
       
       /*
@@ -322,6 +331,7 @@ export default {
         Experiment: config.experimentName,
         Condition: this.trial.condition_id,
         ItemId: this.trial.item_id,
+        SentenceType: this.trial.sentenceType,
       };
     },
 
@@ -644,19 +654,46 @@ export default {
       this.readingTime =
         Date.now() - this.readingStart;
 
-      /*
-       * Reading has ended.
-       */
+      //reading has ended
       this.started = false;
       this.reading = false;
+      
+      // Start rating timer when the questions are rendered
+      this.$nextTick(() => {
+        this.ratingStart = performance.now();
+      });
+    },
 
-      /*
-       * Show the question, or immediately finish the trial
-       * if there is no question.
-       */
-      if (!this.question) {
-        this.finishTrial();
+    recordGrammarResponse() {
+      if (this.ratingStart === null) return;
+    
+      const rt = Math.round(
+        performance.now() - this.ratingStart
+      );
+    
+      // First response
+      if (this.grammarResponseTime === null) {
+        this.grammarResponseTime = rt;
       }
+    
+      // Most recent response
+      this.grammarFinalResponseTime = rt;
+    },
+    
+    recordMeaningResponse() {
+      if (this.ratingStart === null) return;
+    
+      const rt = Math.round(
+        performance.now() - this.ratingStart
+      );
+    
+      // First response
+      if (this.meaningResponseTime === null) {
+        this.meaningResponseTime = rt;
+      }
+    
+      // Most recent response
+      this.meaningFinalResponseTime = rt;
     },
 
    finishTrial() {
@@ -679,6 +716,19 @@ export default {
         // Question responses
         grammarRating: this.grammarRating,
         meaningRating: this.meaningRating,
+        
+        // First response times
+        grammarResponseTime: this.grammarResponseTime,
+        meaningResponseTime: this.meaningResponseTime,
+        
+        // Final response times
+        grammarFinalResponseTime: this.grammarFinalResponseTime,
+        meaningFinalResponseTime: this.meaningFinalResponseTime,
+        
+        // Total time spent on the rating screen
+        ratingTime: this.ratingStart === null
+          ? null
+          : Math.round(performance.now() - this.ratingStart),
     
         // Reading data
         readingTime: this.readingTime,
