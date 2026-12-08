@@ -67,7 +67,7 @@ function isBlank(value) {
 }
 
 /** Convert a CSV row into the trial object consumed by <MotrTrial>. */
-function toTrial(row, phase) {
+function toTrial(row, phase, sentenceType) {
   return {
     item_id: String(row.item_id),
     condition_id: String(row.condition_id),
@@ -81,13 +81,16 @@ function toTrial(row, phase) {
           .map((s) => s.trim()),
     correct: isBlank(row.correct) ? null : String(row.correct),
     phase, // "practice" | "main"
+    sentenceType, // "experimental" | "filler" | "practice"
     row, // the full original CSV row, in case you need extra columns
   };
 }
 
 /** Practice trials, in file order. */
 export function buildPracticeTrials() {
-  return practiceRows.slice(0, config.nPractice).map((r) => toTrial(r, "practice"));
+  return practiceRows
+    .slice(0, config.nPractice)
+    .map((r) => toTrial(r, "practice", "practice"));
 }
 
 /**
@@ -217,12 +220,12 @@ export function buildMainTrials(listId) {
 
   // Load experimental items
   const experimentalItems = lists[listId].map(
-    (row) => toTrial(row, "main")
+    (row) => toTrial(row, "main", "experimental")
   );
-
-  // Randomly select fillers
+  
+  // Randomly select and label fillers
   const fillers = _.sampleSize(fillerRows, config.nFillers)
-    .map((row) => toTrial(row, "main"));
+    .map((row) => toTrial(row, "main", "filler"));
 
   // Randomize experimental items with condition constraint
   const shuffledItems = shuffleWithConditionConstraint(
