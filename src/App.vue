@@ -230,7 +230,7 @@
           Your browser does not support the video element.
         </video>
       </div> 
-      <p v-if="practiceTrials.length">We will start with a few practice sentences.</p>
+      
     </InstructionScreen>
 
     <InstructionScreen title="Sentence Rating Instructions">
