@@ -659,9 +659,8 @@ export default {
       }
     },
 
-    finishTrial() {
-
-      // Require both ratings
+   finishTrial() {
+      // Make sure both questions have been answered
       if (
         this.grammarRating === null ||
         this.meaningRating === null
@@ -677,11 +676,11 @@ export default {
         Phase: this.trial.phase,
         TrialText: this.trial.text,
     
-        // Grammar and meaning ratings
+        // Question responses
         grammarRating: this.grammarRating,
         meaningRating: this.meaningRating,
     
-        // Reading and experiment information
+        // Reading data
         readingTime: this.readingTime,
         ListId: this.listId,
         zoomPercent: zoomPercent(),
