@@ -1,4 +1,4 @@
-/**
+/*
  * Loads the experimental materials and builds the trial sequence.
  *
  * Files (see materials/README.md for the column spec):
@@ -8,103 +8,58 @@
  *
  * All CSVs are bundled into the app at build time by csv-loader (see vue.config.js).
  */
+
 import _ from "lodash";
 import config from "./config";
 import practiceRows from "../materials/practice.csv";
+import fillerRows from "../materials/fillers.csv";
 
-//helper for loading folders contaning list_a.csv, etc 
-function loadLists(context){
-  const lists = {};
-  
-  context.keys().forEach((key) => {
-    const match = key.match(/list_([A-Za-z0-9]+)\.csv$/);
-    
-    if (match){
-      const id = match[1];
-      lists[id] = context(key);
-    }
-  });
-  return lists;
-}
-
-//expererimental lists ---- block 2
-
-const expBlock2Context = require.context(
-  "../materials/lists_exp_block_2_shuffled",
+// Load all experimental lists
+const listContext = require.context(
+  "../materials/lists",
   false,
   /^\.\/list_[A-Za-z0-9]+\.csv$/
 );
 
-const expBlock2Lists = loadLists(expBlock2Context);
+const lists = {};
 
-//filler lists -- block 2
-const fillerBlock2Context = require.context(
-  "../materials/lists_filler_block_2",
-  false,
-  /^\.\/list_[A-Za-z0-9]+\.csv$/
-);
+listContext.keys().forEach((key) => {
+  const match = key.match(/list_([A-Za-z0-9]+)\.csv$/);
 
-const fillerBlock2Lists = loadLists(fillerBlock2Context);
+  if (match) {
+    lists[match[1]] = listContext(key);
+  }
+});
 
+export const listIds = Object.keys(lists).sort();
 
-
-//experimental lists --- block 3
-const expBlock3Context = require.context(
-  "../materials/lists_exp_block_3_shuffled",
-  false,
-  /^\.\/list_[A-Za-z0-9]+\.csv$/
-);
-
-const expBlock3Lists = loadLists(expBlock3Context);
-
-
-//filler lists --- block 3
-const fillerBlock3Context = require.context(
-  "../materials/lists_filler_block_3",
-  false,
-  /^\.\/list_[A-Za-z0-9]+\.csv$/
-);
-
-const fillerBlock3Lists = loadLists(fillerBlock3Context);
-
-
-//only list IDs that exist in all four folders
-export const listIds = Object.keys(expBlock2Lists)
-  .filter(
-    (id) =>
-      fillerBlock2Lists[id] &&
-      expBlock3Lists[id] &&
-      fillerBlock3Lists[id]
-  )
-  .sort();
-
-
-/**
- * Pick the list for this participant: ?LIST_ID=N in the URL wins; otherwise
- * config.defaultList ("random" or a list number).
- */
+// Select participant's list
 export function chooseListId() {
   if (listIds.length === 0) {
-    throw new Error("No matching list IDs found across all four list folders.");
+    throw new Error("No experimental lists found.");
   }
-  
+
   const params = new URLSearchParams(window.location.search);
   const requested = params.get("LIST_ID");
-  
+
   if (requested !== null) {
-    if(listIds.includes(requested)){
-      return requested;
+    const requestedId = requested.padStart(2, "0");
+
+    if (listIds.includes(requestedId)) {
+      return requestedId;
     }
-    console.warn(`[MoTR] LIST_ID=${requested} does not exist in all four fodlers; falling back to default`);
-    
+
+    throw new Error(`LIST_ID=${requested} does not exist.`);
   }
-  
-  if (config.defaultList === "random") return _.sample(listIds);
-  const defaultId = String(config.defaultList);
-  
+
+  if (config.defaultList === "random") {
+    return _.sample(listIds);
+  }
+
+  const defaultId = String(config.defaultList).padStart(2, "0");
+
   return listIds.includes(defaultId) ? defaultId : listIds[0];
 }
-
 
 //trial conversion
 function isBlank(value) {
@@ -255,39 +210,45 @@ function interleaveFillers(items, fillers){
 //main exp
 
 export function buildMainTrials(listId) {
-  //block 2
-  const block2Items = shuffleWithConditionConstraint(
-    expBlock2Lists[listId].map(
-      (r) => toTrial(r,"main")
-    )
+
+  if (!lists[listId]) {
+    throw new Error(`Experimental list ${listId} not found.`);
+  }
+
+  // Load experimental items
+  const experimentalItems = lists[listId].map(
+    (row) => toTrial(row, "main")
   );
-    
-  const block2Fillers = 
-    fillerBlock2Lists[listId].map(
-      (r) => toTrial(r,"main")
-    );
-    
-  const block2 = interleaveFillers(
-    block2Items,
-    block2Fillers
+
+  // Load fillers
+  const fillers = fillerRows.map(
+    (row) => toTrial(row, "main")
   );
-    
-  //block 3
-  const block3Items = shuffleWithConditionConstraint(
-    expBlock3Lists[listId].map(
-      (r) => toTrial(r,"main")
-    )
+
+  // Randomize experimental items with condition constraint
+  const shuffledItems = shuffleWithConditionConstraint(
+    experimentalItems
   );
-  
-  const block3Fillers = 
-    fillerBlock3Lists[listId].map(
-      (r) => toTrial(r,"main")
-    );
-  const block3 = interleaveFillers(
-    block3Items,
-    block3Fillers
+
+  // Randomly interleave fillers with experimental items
+  const mainTrials = interleaveFillers(
+    shuffledItems,
+    fillers
   );
-  
-  //block2 finishes before block3 begins
-  return block2.concat(block3);
+
+  // Print information for debugging
+  console.log("Selected list:", listId);
+  console.log("Experimental items:", experimentalItems.length);
+  console.log("Fillers:", fillers.length);
+  console.log("Total main trials:", mainTrials.length);
+
+  console.table(
+    mainTrials.map((trial) => ({
+      item_id: trial.item_id,
+      condition_id: trial.condition_id,
+      text: trial.text
+    }))
+  );
+
+  return mainTrials;
 }

@@ -1,301 +1,281 @@
-item_id,condition_id,text,question,options,correct
-3,NPS_AMB,The woman maintained the mail disappeared mysteriously from her front porch.,Could the woman find the mail?,Yes|No,No
-10,MVRR_AMB,The player paid the bonus remained essentially the same despite his sudden fame and wealth.,Did the player pay the bonus to someone?,Yes|No,No
-11,MVRR_AMB,The recent hire offered the job prepared many students for careers in media.,Did the new hire offer the job to someone?,Yes|No,No
-13,NPZ_AMB,Although the mayor changed the document provided sufficient evidence for what he had promised.,Did the mayor change the document?,Yes|No,No
-14,NPZ_AMB,After the basketball player signed the contract created another controversy in the NBA.,Were there already controversies in the NBA?,Yes|No,Yes
-15,MVRR_AMB,The engineer brought the equipment required constant supervision from senior technicians.,Did the engineer bring the equipment to someone?,Yes|No,No
-16,NPS_AMB,The little girl found the lamb remained relatively calm despite the absence of its mother.,Was the lamb's mother missing?,Yes|No,Yes
-18,MVRR_AMB,The governor awarded the contract received sweeping support across the entire state.,Did the governor award the contract to someone?,Yes|No,No
-19,NPS_AMB,The patient reported the treatment continued causing uncomfortable side effects like nausea.,Did the patient's nausea last for a while?,Yes|No,Yes
-20,NPZ_AMB,Once the operator stopped the machine started working efficiently without any supervision.,Did the operator stop the machine?,Yes|No,No
-23,NPS_AMB,The new chef claimed the restaurant separated mediocre cooks from gifted ones.,Did the chef join the restaurant recently?,Yes|No,Yes
-24,NPZ_AMB,When the apprentice baker worked the oven produced smaller cakes because he lacked experience.,Why were the cakes small?,The baker was not good.|The oven was not reliable.,The baker was not good.
-1,MVRR_UAMB,The suspect who was sent the file deserved further investigation given the new evidence.,Did the suspect send the file to someone?,Yes|No,No
-2,MVRR_UAMB,The corrupt politician who was handed the bill received unwelcome attention from southern voters.,Did the politician hand the bill to someone?,Yes|No,No
-4,MVRR_UAMB,The boy who was fed the chicken stayed surprisingly happy despite having a mild allergic reaction.,Did the boy feed the chicken?,Yes|No,No
-5,NPZ_UAMB,"After the new doctor left, the operation appeared increasingly likely to succeed.",Did the doctor appear likely to succeed?,Yes|No,No
-6,NPZ_UAMB,"After the professor read, the grant gained more attention due to her excellent description.",Who or what got a lot of attention?,The grant|The professor,The grant
-7,NPZ_UAMB,"After the technician called, the service stopped working almost immediately to his surprise.",Did the technician stop working?,Yes|No,No
-8,NPS_UAMB,The mechanic observed that the truck needed several more hours to be repaired.,Had the truck broken down?,Yes|No,Yes
-9,NPZ_UAMB,"After the guitarist began, the song failed dramatically because he skipped the sound check.",Did the guitarist complete the sound check?,Yes|No,No
-12,NPS_UAMB,The assistant manager discovered that the training seemed unnecessarily demanding for new staff.,Was the training difficult?,Yes|No,Yes
-17,NPS_UAMB,The yoga instructor demonstrated that the position demanded immense physical effort from everyone.,Was the yoga position challenging?,Yes|No,Yes
-21,MVRR_UAMB,The dancer who was assigned the ballet achieved incredible success for a new performer.,Did the dancer assign the ballet to someone?,Yes|No,No
-22,NPS_UAMB,The contestant revealed that the money became unavailable to him when the show's budget shrank.,What did the contestant reveal?,The money|The unavailability of the money,The unavailability of the money
-6,NPS_AMB,The professor noticed the grant gained more attention from marine biologists.,Who paid attention to the grant?,The professor|Marine biologists,Marine biologists
-8,NPS_AMB,The mechanic observed the truck needed several more hours to be repaired.,Had the truck broken down?,Yes|No,Yes
-15,NPZ_AMB,After the engineer moved the equipment required constant supervision from senior technicians.,Did the engineer move the equipment?,Yes|No,No
-17,NPS_AMB,The yoga instructor demonstrated the position demanded immense physical effort from everyone.,Was the yoga position challenging?,Yes|No,Yes
-19,MVRR_AMB,The patient refused the treatment continued causing uncomfortable scenes in the ER.,Did the patient refuse the treatment?,Yes|No,No
-21,MVRR_AMB,The dancer assigned the ballet achieved incredible success for a new performer.,Did the dancer assign the ballet to someone?,Yes|No,No
-1,NPS_UAMB,The suspect showed that the file deserved further investigation during the murder trial.,Who drew attention to the file during the trial?,The suspect|The lawyer,The suspect
-3,NPS_UAMB,The woman maintained that the mail disappeared mysteriously from her front porch.,Could the woman find the mail?,Yes|No,No
-10,MVRR_UAMB,The player who was paid the bonus remained essentially the same despite his sudden fame and wealth.,Did the player pay the bonus to someone?,Yes|No,No
-20,MVRR_UAMB,The operator who was brought the machine started working efficiently with the added automation.,Was the machine helpful?,Yes|No,Yes
-22,NPZ_UAMB,"After the contestant lost, the money became unavailable despite his previous three wins in a row.",How many times did the contestant win?,Three|Zero,Three
-23,NPS_UAMB,The new chef claimed that the restaurant separated mediocre cooks from gifted ones.,Did the chef join the restaurant recently?,Yes|No,Yes
-5,NPZ_AMB,After the new doctor left the operation appeared increasingly likely to succeed.,Did the doctor appear likely to succeed?,Yes|No,No
-12,NPS_AMB,The assistant manager discovered the training seemed unnecessarily demanding for new staff.,Was the training difficult?,Yes|No,Yes
-13,NPS_AMB,The mayor showed the document provided sufficient evidence to prove her innocence.,Was there enough proof?,Yes|No,Yes
-16,NPZ_AMB,When the little girl attacked the lamb remained relatively calm despite the sudden assault.,Was the little girl kind to the lamb?,Yes|No,No
-20,NPS_AMB,The operator observed the machine started working efficiently all of a sudden.,Did the machine turn out to be functional?,Yes|No,Yes
-23,MVRR_AMB,The new chef offered the restaurant separated mediocre cooks from gifted ones.,Did the chef offer the restaurant to someone?,Yes|No,No
-2,NPS_UAMB,The corrupt politician mentioned that the bill received unwelcome attention from southern voters.,Did the bill receive any negative attention?,Yes|No,Yes
-8,MVRR_UAMB,The mechanic who was brought the truck needed several more hours to fully repair it.,Did the mechanic bring the truck?,Yes|No,No
-9,NPS_UAMB,The guitarist knew that the song failed dramatically because of the tensions within the band.,Did the band members have some interpersonal conflict?,Yes|No,Yes
-11,NPZ_UAMB,"Once the recent hire started, the job prepared many students for careers in media.",Did the job help any students?,Yes|No,Yes
-14,NPZ_UAMB,"After the basketball player signed, the contract created another political controversy in the NBA.",Were there already controversies in the NBA?,Yes|No,Yes
-4,MVRR_AMB,The boy fed the chicken stayed surprisingly happy despite having a mild allergic reaction.,Did the boy feed the chicken?,Yes|No,No
-14,MVRR_AMB,The basketball player handed the contract created another controversy in the NBA.,Did the player hand the contract to someone?,Yes|No,No
-18,NPZ_AMB,While the governor read the contract received sweeping support from the audience at the rally.,How much support did the contract receive?,Limited|Extensive,Extensive
-22,NPS_AMB,The contestant revealed the money became unavailable to him when the show's budget shrank.,What did the contestant reveal?,The money|The unavailability of the money,The unavailability of the money
-2,NPZ_UAMB,"After the corrupt politician signed, the bill received unwelcome attention from southern voters.",Did the southern voters disapprove of the bill?,Yes|No,Yes
-6,NPS_UAMB,The professor noticed that the grant gained more attention from marine biologists.,Who paid attention to the grant?,The professor|Marine biologists,Marine biologists
-7,NPS_UAMB,The technician reported that the service stopped working almost immediately after the storm started.,When did the service stop working?,After the storm|Before the storm,After the storm
-3,NPZ_AMB,After the woman moved the mail disappeared mysteriously from the delivery system.,Did the woman move the mail?,Yes|No,No
-9,NPZ_AMB,After the guitarist began the song failed dramatically because he skipped the sound check.,Did the guitarist complete the sound check?,Yes|No,No
-14,NPS_AMB,The basketball player mentioned the contract created another controversy in the NBA.,Were there already controversies in the NBA?,Yes|No,Yes
-17,MVRR_AMB,The yoga instructor offered the position demanded immense physical effort from everyone.,Did the instructor offer the position to someone?,Yes|No,No
-21,NPS_AMB,The dancer knew the ballet achieved incredible success for a small local production.,What production achieved incredible success?,A ballet|A musical,A ballet
-23,NPZ_AMB,Once the new chef started the restaurant separated mediocre cooks from gifted ones.,Did the chef join the restaurant recently?,Yes|No,Yes
-24,MVRR_AMB,The apprentice baker assigned the oven produced smaller cakes because he lacked experience.,Did the apprentice baker assign the oven to someone?,Yes|No,No
-4,NPS_UAMB,The boy found that the chicken stayed surprisingly happy in the new barn.,Was the chicken satisfied in the new barn?,Yes|No,Yes
-8,NPZ_UAMB,"Because the mechanic stopped, the truck needed several more hours before it could be fully repaired.",Did the mechanic stop the truck?,Yes|No,No
-11,NPS_UAMB,The recent hire claimed that the job prepared many students for careers in media.,Did the hire believe the job helped students?,Yes|No,Yes
-12,NPZ_UAMB,"While the assistant manager worked, the training seemed unnecessarily demanding to him.",Was the training difficult?,Yes|No,Yes
-15,MVRR_UAMB,The engineer who was brought the equipment required constant supervision from senior technicians.,Did the engineer bring the equipment to someone?,Yes|No,No
-16,NPZ_UAMB,"When the little girl attacked, the lamb remained relatively calm despite the sudden assault.",Was the little girl kind to the lamb?,Yes|No,No
-18,MVRR_UAMB,The governor who was awarded the contract received sweeping support across the entire state.,Did the governor award the contract to someone?,Yes|No,No
-7,NPS_AMB,The technician reported the service stopped working almost immediately after the storm started.,When did the service stop working?,After the storm|Before the storm,After the storm
-11,NPS_AMB,The recent hire claimed the job prepared many students for careers in media.,Did the hire believe the job helped students?,Yes|No,Yes
-13,MVRR_AMB,The mayor sent the document provided sufficient evidence that it was simply blackmail.,Did the mayor send the document to someone?,Yes|No,No
-19,NPZ_AMB,Before the patient called the treatment continued causing uncomfortable side effects like nausea.,Did the patient's nausea last for a while?,Yes|No,Yes
-1,NPZ_UAMB,"Because the suspect changed, the file deserved further investigation during the jury discussions.",Did the suspect change the file?,Yes|No,No
-3,NPZ_UAMB,"After the woman moved, the mail disappeared mysteriously from the delivery system.",Did the woman move the mail?,Yes|No,No
-14,NPS_UAMB,The basketball player mentioned that the contract created another controversy in the NBA.,Were there already controversies in the NBA?,Yes|No,Yes
-16,NPS_UAMB,The little girl found that the lamb remained relatively calm despite the absence of its mother.,Was the lamb's mother missing?,Yes|No,Yes
-17,MVRR_UAMB,The yoga instructor who was offered the position demanded immense physical effort from everyone.,Did the instructor offer the position to someone?,Yes|No,No
-20,NPS_UAMB,The operator observed that the machine started working efficiently all of a sudden.,Did the machine turn out to be functional?,Yes|No,Yes
-24,MVRR_UAMB,The apprentice baker who was assigned the oven produced smaller cakes because he lacked experience.,Did the apprentice baker assign the oven to someone?,Yes|No,No
-1,MVRR_AMB,The suspect sent the file deserved further investigation given the new evidence.,Did the suspect send the file to someone?,Yes|No,No
-2,MVRR_AMB,The corrupt politician handed the bill received unwelcome attention from southern voters.,Did the politician hand the bill to someone?,Yes|No,No
-6,NPZ_AMB,After the professor read the grant gained more attention due to her excellent description.,Who or what got a lot of attention?,The grant|The professor,The grant
-8,NPZ_AMB,Because the mechanic stopped the truck needed several more hours before it could be fully repaired.,Did the mechanic stop the truck?,Yes|No,No
-15,NPS_AMB,The engineer maintained the equipment required constant supervision from senior technicians.,Did the engineer maintain the equipment?,Yes|No,No
-16,MVRR_AMB,The little girl fed the lamb remained relatively calm despite having asked for beef.,Did the girl feed the lamb?,Yes|No,No
-3,MVRR_UAMB,The woman who was brought the mail disappeared mysteriously after reading the bad news in it.,Did the woman receive the mail?,Yes|No,Yes
-4,NPZ_UAMB,"Although the boy attacked, the chicken stayed surprisingly happy as if nothing happened.",Was the chicken disturbed by the boy's attack?,Yes|No,No
-5,MVRR_UAMB,The new doctor who was offered the operation appeared increasingly likely to succeed in her career.,Did the doctor offer the operation to someone?,Yes|No,No
-12,MVRR_UAMB,The assistant manager who was assigned the training seemed unnecessarily demanding to new staff.,Was the assistant manager being harsh?,Yes|No,Yes
-13,NPZ_UAMB,"Although the mayor changed, the document provided sufficient evidence for what he had promised.",Did the mayor change the document?,Yes|No,No
-24,NPS_UAMB,The apprentice baker discovered that the oven produced smaller cakes because it heated too fast.,Did the apprentice baker discover the oven?,Yes|No,No
-20,MVRR_AMB,The operator brought the machine started working efficiently with the added automation.,Was the machine helpful?,Yes|No,Yes
-22,NPZ_AMB,After the contestant lost the money became unavailable despite his previous three wins in a row.,How many times did the contestant win?,Three|Zero,Three
-13,NPS_UAMB,The mayor showed that the document provided sufficient evidence to prove her innocence.,Was there enough proof?,Yes|No,Yes
-15,NPZ_UAMB,"After the engineer moved, the equipment required constant supervision from senior technicians.",Did the engineer move the equipment?,Yes|No,No
-17,NPZ_UAMB,"Before the yoga instructor left, the position demanded immense physical effort from everyone.",Was the position hard?,Yes|No,Yes
-19,MVRR_UAMB,The patient who was refused the treatment continued causing uncomfortable scenes in the ER.,Did the patient refuse the treatment?,Yes|No,No
-21,NPS_UAMB,The dancer knew that the ballet achieved incredible success for a small local production.,What production achieved incredible success?,A ballet|A musical,A ballet
-24,NPZ_UAMB,"When the apprentice baker worked, the oven produced smaller cakes because he lacked experience.",Why were the cakes small?,The baker was not good.|The oven was not reliable.,The baker was not good.
-5,NPS_AMB,The new doctor demonstrated the operation appeared increasingly likely to succeed.,What did the doctor demonstrate?,The operation|The operation's likelihood of success,The operation's likelihood of success
-6,MVRR_AMB,The professor awarded the grant gained more attention from marine biologists.,Did the professor award the grant to someone?,Yes|No,No
-7,NPZ_AMB,After the technician called the service stopped working almost immediately to his surprise.,Did the technician stop working?,Yes|No,No
-21,NPZ_AMB,Once the dancer began the ballet achieved incredible success for a show with a new performer.,What show achieved incredible success?,A musical|A ballet,A ballet
-22,MVRR_AMB,The contestant paid the money became unavailable and suddenly terminated his contract.,Did the contestant pay the money to someone?,Yes|No,No
-10,NPZ_UAMB,"Although the player lost, the bonus remained essentially the same as in the original contract.",Did the player lose the bonus?,Yes|No,No
-18,NPS_UAMB,The governor noticed that the contract received sweeping support across the entire state.,How much support did the contract receive?,Extensive|Limited,Extensive
-23,NPZ_UAMB,"Once the new chef started, the restaurant separated mediocre cooks from gifted ones.",Did the chef join the restaurant recently?,Yes|No,Yes
-1,NPS_AMB,The suspect showed the file deserved further investigation during the murder trial.,Who drew attention to the file during the trial?,The suspect|The lawyer,The suspect
-2,NPZ_AMB,After the corrupt politician signed the bill received unwelcome attention from southern voters.,Did the southern voters disapprove of the bill?,Yes|No,Yes
-4,NPS_AMB,The boy found the chicken stayed surprisingly happy in the new barn.,Was the chicken satisfied in the new barn?,Yes|No,Yes
-7,MVRR_AMB,The technician refused the service stopped working almost immediately after the argument.,Did the technician refuse the service?,Yes|No,No
-9,MVRR_AMB,The guitarist assigned the song failed dramatically because he never practiced enough.,Did the guitarist assign the song to someone?,Yes|No,No
-12,NPZ_AMB,While the assistant manager worked the training seemed unnecessarily demanding to him.,Was the training difficult?,Yes|No,Yes
-17,NPZ_AMB,Before the yoga instructor left the position demanded immense physical effort from everyone.,Was the position hard?,Yes|No,Yes
-24,NPS_AMB,The apprentice baker discovered the oven produced smaller cakes because it heated too fast.,Did the apprentice baker discover the oven?,Yes|No,No
-13,MVRR_UAMB,The mayor who was sent the document provided sufficient evidence that it was simply blackmail.,Did the mayor send the document to someone?,Yes|No,No
-14,MVRR_UAMB,The basketball player who was handed the contract created another controversy in the NBA.,Did the player hand the contract to someone?,Yes|No,No
-15,NPS_UAMB,The engineer maintained that the equipment required constant supervision from senior technicians.,Did the engineer maintain the equipment?,Yes|No,No
-18,NPZ_UAMB,"While the governor read, the contract received sweeping support from the audience at the rally.",How much support did the contract receive?,Limited|Extensive,Extensive
-19,NPZ_UAMB,"Before the patient called, the treatment continued causing uncomfortable side effects like nausea.",Did the patient's nausea last for a while?,Yes|No,Yes
-22,MVRR_UAMB,The contestant who was paid the money became unavailable and suddenly terminated his contract.,Did the contestant pay the money to someone?,Yes|No,No
-23,MVRR_UAMB,The new chef who was offered the restaurant separated mediocre cooks from gifted ones.,Did the chef offer the restaurant to someone?,Yes|No,No
-1,NPZ_AMB,Because the suspect changed the file deserved further investigation during the jury discussions.,Did the suspect change the file?,Yes|No,No
-8,MVRR_AMB,The mechanic brought the truck needed several more hours to fully repair it.,Did the mechanic bring the truck?,Yes|No,No
-10,NPS_AMB,The player revealed the bonus remained essentially the same as in the original contract.,Was the contract violated?,Yes|No,No
-7,MVRR_UAMB,The technician who was refused the service stopped working almost immediately after the argument.,Did the technician refuse the service?,Yes|No,No
-16,MVRR_UAMB,The little girl who was fed the lamb remained relatively calm despite having asked for beef.,Did the girl feed the lamb?,Yes|No,No
-21,NPZ_UAMB,"Once the dancer began, the ballet achieved incredible success for a show with a new performer.",What show achieved incredible success?,A musical|A ballet,A ballet
-4,NPZ_AMB,Although the boy attacked the chicken stayed surprisingly happy as if nothing happened.,Was the chicken disturbed by the boy's attack?,Yes|No,No
-6,MVRR_UAMB,The professor who was awarded the grant gained more attention from marine biologists.,Did the professor award the grant to someone?,Yes|No,No
-9,MVRR_UAMB,The guitarist who was assigned the song failed dramatically because he never practiced enough.,Did the guitarist assign the song to someone?,Yes|No,No
-11,MVRR_UAMB,The recent hire who was offered the job prepared many students for careers in media.,Did the new hire offer the job to someone?,Yes|No,No
-18,NPS_AMB,The governor noticed the contract received sweeping support across the entire state.,How much support did the contract receive?,Extensive|Limited,Extensive
-5,NPS_UAMB,The new doctor demonstrated that the operation appeared increasingly likely to succeed.,What did the doctor demonstrate?,The operation|The operation's likelihood of success,The operation's likelihood of success
-10,NPS_UAMB,The player revealed that the bonus remained essentially the same as in the original contract.,Was the contract violated?,Yes|No,No
-19,NPS_UAMB,The patient reported that the treatment continued causing uncomfortable side effects like nausea.,Did the patient's nausea last for a while?,Yes|No,Yes
-2,NPS_AMB,The corrupt politician mentioned the bill received unwelcome attention from southern voters.,Did the bill receive any negative attention?,Yes|No,Yes
-3,MVRR_AMB,The woman brought the mail disappeared mysteriously after reading the bad news in it.,Did the woman receive the mail?,Yes|No,Yes
-5,MVRR_AMB,The new doctor offered the operation appeared increasingly likely to succeed in her career.,Did the doctor offer the operation to someone?,Yes|No,No
-9,NPS_AMB,The guitarist knew the song failed dramatically because of the tensions within the band.,Did the band members have some interpersonal conflict?,Yes|No,Yes
-11,NPZ_AMB,Once the recent hire started the job prepared many students for careers in media.,Did the job help any students?,Yes|No,Yes
-12,MVRR_AMB,The assistant manager assigned the training seemed unnecessarily demanding to new staff.,Was the assistant manager being harsh?,Yes|No,Yes
-20,NPZ_UAMB,"Once the operator stopped, the machine started working efficiently without any supervision.",Did the operator stop the machine?,Yes|No,No
-10,NPZ_AMB,Although the player lost the bonus remained essentially the same as in the original contract.,Did the player lose the bonus?,Yes|No,No
-25,RC_Subj,The bus driver who followed the kids wondered about the location of a hotel.,Who was being followed?,The bus driver|The kids,The kids
-26,RC_Subj,The chef who distracted the cameraman poured the flour onto the counter.,Who was being distracted?,The chef|The cameraman,The cameraman
-27,RC_Obj,The children who the father woke bothered him about the trip to the beach.,Who was woken up?,The children|The father,The children
-28,RC_Obj,The class that the teacher disliked skimmed the reading for the week.,Who was disliked?,The class|The teacher,The class
-37,RC_Subj,The manager who visited the boss remembered some inconvenient facts.,Who remembered the facts?,The boss|The manager,The manager
-38,RC_Subj,The mathematician who visited the chairman created a solution to the wellknown problem.,Who created the solution?,The mathematician|The chairman,The mathematician
-39,RC_Obj,The monkeys that the zookeepers watched charged the bars of their cage.,Who charged the bars of the cage?,The zookeepers|The monkeys,The monkeys
-40,RC_Obj,The movie star who the organizers visited proposed an annual prize.,Who proposed a prize?,The movie star|The organizers,The movie star
-29,RC_Subj,The dancer that loved the audience ignored some basic principles.,Who was loved?,The dancer|The audience,The audience
-30,RC_Subj,The employees that noticed the fireman hurried across the open field.,Who was noticed?,The employees|The fireman,The fireman
-31,RC_Obj,The farmer that the customers approached lifted the chickens from their coop.,Who was approached?,The customers|The farmer,The farmer
-32,RC_Obj,The farmer who the rancher hired piled the seeds in long rows.,Who was hired?,The rancher|The farmer,The farmer
-41,RC_Subj,The neighbor who observed the couple purchased the old Victorian house.,Who purchased the house?,The couple|The neighbor,The neighbor
-42,RC_Subj,The pilot who delayed the ground crew remained on the runway for a long time.,Who was on the runway?,The pilot|The ground crew,The pilot
-43,RC_Obj,The soldiers that the natives helped climbed the big rock that blocked the path.,Who climbed the rock?,The natives|The soldiers,The soldiers
-44,RC_Obj,The speaker who the economists entertained predicted a good year for the industry.,Who predicted a good year?,The speaker|The economists,The speaker
-33,RC_Subj,The firemen that called the residents attacked the house with high-powered hoses.,Who got a call?,The residents|The firemen,The residents
-34,RC_Subj,The girl who watched the parents changed a critical part of the story.,Who was being watched?,The parents|The girl,The parents
-35,RC_Obj,The investigator who the agency phoned considered Ms. Reynolds from accounting.,Who got a phone call?,The agency|The investigator,The investigator
-36,RC_Obj,The judge who the witnesses addressed noticed the defense attorneys.,Who was being addressed?,The witnesses|The judge,The judge
-45,RC_Subj,The table top that rested on the box screwed directly to the legs.,What attached to the legs?,The box|The table top,The table top
-46,RC_Subj,The trainer who called the jockey rubbed the horse's skin.,Who pet the horse?,The trainer|The jockey,The trainer
-47,RC_Obj,The veteran who the coach admired defeated his greatest rival.,Who defeated their rival?,The coach|The veteran,The veteran
-48,RC_Obj,The visitor who the student introduced walked across the quad.,Who walked across the quad?,The visitor|The student,The visitor
-25,RC_Obj,The bus driver who the kids followed wondered about the location of a hotel.,Who was being followed?,The bus driver|The kids,The bus driver
-26,RC_Obj,The chef who the cameraman distracted poured the flour onto the counter.,Who was being distracted?,The chef|The cameraman,The chef
-27,RC_Subj,The children who woke the father bothered him about the trip to the beach.,Who was woken up?,The children|The father,The father
-28,RC_Subj,The class that disliked the teacher skimmed the reading for the week.,Who was disliked?,The class|The teacher,The teacher
-37,RC_Obj,The manager who the boss visited remembered some inconvenient facts.,Who remembered the facts?,The boss|The manager,The manager
-38,RC_Obj,The mathematician who the chairman visited created a solution to the wellknown problem.,Who created the solution?,The mathematician|The chairman,The mathematician
-39,RC_Subj,The monkeys that watched the zookeepers charged the bars of their cage.,Who charged the bars of the cage?,The zookeepers|The monkeys,The monkeys
-40,RC_Subj,The movie star who visited the organizers proposed an annual prize.,Who proposed a prize?,The movie star|The organizers,The movie star
-29,RC_Obj,The dancer that the audience loved ignored some basic principles.,Who was loved?,The dancer|The audience,The dancer
-30,RC_Obj,The employees that the fireman noticed hurried across the open field.,Who was noticed?,The employees|The fireman,The employees
-31,RC_Subj,The farmer that approached the customers lifted the chickens from their coop.,Who was approached?,The customers|The farmer,The customers
-32,RC_Subj,The farmer who hired the rancher piled the seeds in long rows.,Who was hired?,The rancher|The farmer,The rancher
-41,RC_Obj,The neighbor who the couple observed purchased the old Victorian house.,Who purchased the house?,The couple|The neighbor,The neighbor
-42,RC_Obj,The pilot who the ground crew delayed remained on the runway for a long time.,Who was on the runway?,The pilot|The ground crew,The pilot
-43,RC_Subj,The soldiers that helped the natives climbed the big rock that blocked the path.,Who climbed the rock?,The natives|The soldiers,The soldiers
-44,RC_Subj,The speaker who entertained the economists predicted a good year for the industry.,Who predicted a good year?,The speaker|The economists,The speaker
-33,RC_Obj,The firemen that the residents called attacked the house with high-powered hoses.,Who got a call?,The residents|The firemen,The firemen
-34,RC_Obj,The girl who the parents watched changed a critical part of the story.,Who was being watched?,The parents|The girl,The girl
-35,RC_Subj,The investigator who phoned the agency considered Ms. Reynolds from accounting.,Who got a phone call?,The agency|The investigator,The agency
-36,RC_Subj,The judge who addressed the witnesses noticed the defense attorneys.,Who was being addressed?,The witnesses|The judge,The witnesses
-45,RC_Obj,The table top that the box rested on screwed directly to the legs.,What attached to the legs?,The box|The table top,The table top
-46,RC_Obj,The trainer who the jockey called rubbed the horse's skin.,Who pet the horse?,The trainer|The jockey,The trainer
-47,RC_Subj,The veteran who admired the coach defeated his greatest rival.,Who defeated their rival?,The coach|The veteran,The veteran
-48,RC_Subj,The visitor who introduced the student walked across the quad.,Who walked across the quad?,The visitor|The student,The visitor
-49,AttachMulti,"In the lobby, Clyde bumped into the chauffeur of the CEO who is reckless and very unpopular with the company.",Where was Clyde?,In the lobby|At the company's offices,In the lobby
-50,AttachHigh,Edwin has been reading about the sister of the actors who was visiting the resort in Death Valley.,Where was the resort?,The desert|The seaside,The desert
-51,AttachLow,"From the gallery, Franny observed the nurses of the surgeon who was in charge of the operation currently underway.",Where was Franny?,The gallery|The operating room,The gallery
-55,AttachMulti,"On the fishing trip, we laughed at the uncle of the sailor who was confused about the motor on the boat.",Who got confused?,The uncle|The sailor,NA
-56,AttachHigh,"At trial, we scrutinized the prisoner of the FBI agents who was lying about the incident at the casino.",Who lied?,The prisoner|The FBI agents,The prisoner
-57,AttachLow,"During the demonstration, someone photographed the soldiers of the lieutenant who was camouflaged and hiding in the trees.",Who hid in the trees?,The soldiers|The lieutenant,The lieutenant
-61,AttachMulti,No one quite knew how to respond to the buddies of the janitors who burp without excusing themselves.,Did everyone excuse themselves?,Yes|No,No
-62,AttachHigh,The cunning Wally outmaneuvered the henchmen of the villain who often fail to carry out the plot.,Do the plots always succeed?,Yes|No,No
-63,AttachLow,"Down at the pub, Ollie gossiped about the daughter of the nurses who were at church last Sunday in grimy shorts.",Where was Ollie?,A pub|A church,A pub
-67,AttachMulti,"At the summit, Ursula warmly greeted the advisors of the tycoons who snowboard in Aspen in January.",Who snowboards?,The advisors|The tycoons,NA
-68,AttachHigh,Rosalina testified against the detectives of the senator who were caught spying on his colleagues.,Who got caught spying?,The detectives|The senator,The detectives
-69,AttachLow,"Before the exhibition, Silas telephoned the friend of the bodybuilders who write fan fiction about Batman.",Who writes fan fiction?,The friend|The bodybuilders,The bodybuilders
-52,AttachMulti,Gerald introduced himself to the niece of the billionaire who sails vintage yachts around the Vineyard.,What kind of yachts were sailed?,Old ones|Contemporary ones,Old ones
-53,AttachHigh,"At the potluck, Marcus chatted with the aunt of the nuns who bakes sugar cookies with cute designs.",What kind of cookies were they?,Oatmeal cookies|Sugar cookies,Sugar cookies
-54,AttachLow,"During the budget negotiation, Janet charmed the assistants of the executive who decides almost everything in secret.",What was the venue?,A casual party|A business meeting,A business meeting
-58,AttachMulti,Karl recognized the hostage of the pirate who was on TV this morning on the local news.,Who was on TV this morning?,The hostage|The pirate,NA
-59,AttachHigh,"During the play, we all heckled the murderer of the princes who was disguised as a peasant from nearby Trosselheim.",Who dressed as a peasant?,The murderer|The princes,The murderer
-60,AttachLow,"At the charity show, Noreen nodded to the sidekicks of the actor who was juggling sharp knives and glass bottles.",Who juggled sharp knives?,The sidekicks|The actor,The actor
-64,AttachMulti,From the lounge everyone could see the pilots of the millionaires who were distrusted by everyone at the company.,Who could everyone see?,Pilots|Millionaires,Pilots
-65,AttachHigh,On the news they showed the accomplices of the thief who were indicted for stealing the Mona Lisa.,Where did they show the accomplices?,A documentary|The news,The news
-66,AttachLow,Everyone at the party groaned at the bodyguard of the divas who smoke clove cigarettes constantly.,What type of cigarettes are smoked?,Menthol|Clove,Clove
-70,AttachMulti,"At her orientation, Tamara recently met the nephews of the professors who paint beautiful portraits of local celebrities.",Who paints portraits?,The nephews|The professors,NA
-71,AttachHigh,Everyone at the coffee shop sympathized with the couriers of the florist who were complaining about the weather.,Who complained about the weather?,The couriers|The florist,The couriers
-72,AttachLow,"Despite the good press, we didn't really like the commander of the soldiers who whistle very loudly and for no reason at all.",Who whistles loudly?,The commander|The soldiers,The soldiers
-49,AttachHigh,"In the lobby, Clyde bumped into the chauffeur of the CEOs who is reckless and very unpopular with the company.",Where was Clyde?,In the lobby|At the company's offices,In the lobby
-50,AttachLow,Edwin has been reading about the sisters of the actor who was visiting the resort in Death Valley.,Where was the resort?,The desert|The seaside,The desert
-51,AttachMulti,"From the gallery, Franny observed the nurse of the surgeon who was in charge of the operation currently underway.",Where was Franny?,The gallery|The operating room,The gallery
-55,AttachHigh,"On the fishing trip, we laughed at the uncle of the sailors who was confused about the motor on the boat.",Who got confused?,The uncle|The sailors,The uncle
-56,AttachLow,"At trial, we scrutinized the prisoners of the FBI agent who was lying about the incident at the casino.",Who lied?,The prisoners|The FBI agent,The FBI agent
-57,AttachMulti,"During the demonstration, someone photographed the soldier of the lieutenant who was camouflaged and hiding in the trees.",Who hid in the trees?,The soldier|The lieutenant,NA
-61,AttachHigh,No one quite knew how to respond to the buddies of the janitor who burp without excusing themselves.,Did everyone excuse themselves?,Yes|No,No
-62,AttachLow,The cunning Wally outmaneuvered the henchman of the villains who often fail to carry out the plot.,Do the plots always succeed?,Yes|No,No
-63,AttachMulti,"Down at the pub, Ollie gossiped about the daughters of the nurses who were at church last Sunday in grimy shorts.",Where was Ollie?,A pub|A church,A pub
-67,AttachHigh,"At the summit, Ursula warmly greeted the advisors of the tycoon who snowboard in Aspen in January.",Who snowboards?,The advisors|The tycoon,The advisors
-68,AttachLow,Rosalina testified against the detective of the senators who were caught spying on his colleagues.,Who got caught spying?,The detective|The senators,The senators
-69,AttachMulti,"Before the exhibition, Silas telephoned the friends of the bodybuilders who write fan fiction about Batman.",Who writes fan fiction?,The friends|The bodybuilders,NA
-52,AttachHigh,Gerald introduced himself to the niece of the billionaires who sails vintage yachts around the Vineyard.,What kind of yachts were sailed?,Old ones|Contemporary ones,Old ones
-53,AttachLow,"At the potluck, Marcus chatted with the aunts of the nun who bakes sugar cookies with cute designs.",What kind of cookies were they?,Oatmeal cookies|Sugar cookies,Sugar cookies
-54,AttachMulti,"During the budget negotiation, Janet charmed the assistant of the executive who decides almost everything in secret.",What was the venue?,A casual party|A business meeting,A business meeting
-58,AttachHigh,Karl recognized the hostage of the pirates who was on TV this morning on the local news.,Who was on TV this morning?,The hostage|The pirates,The hostage
-59,AttachLow,"During the play, we all heckled the murderers of the prince who was disguised as a peasant from nearby Trosselheim.",Who dressed as a peasant?,The murderers|The prince,The prince
-60,AttachMulti,"At the charity show, Noreen nodded to the sidekick of the actor who was juggling sharp knives and glass bottles.",Who juggled sharp knives?,The sidekick|The actor,NA
-64,AttachHigh,From the lounge everyone could see the pilots of the millionaire who were distrusted by everyone at the company.,Who could everyone see?,Pilots|Millionaires,Pilots
-65,AttachLow,On the news they showed the accomplice of the thieves who were indicted for stealing the Mona Lisa.,Where did they show the accomplices?,A documentary|The news,The news
-66,AttachMulti,Everyone at the party groaned at the bodyguards of the divas who smoke clove cigarettes constantly.,What type of cigarettes are smoked?,Menthol|Clove,Clove
-70,AttachHigh,"At her orientation, Tamara recently met the nephews of the professor who paint beautiful portraits of local celebrities.",Who paints portraits?,The nephews|The professor,The nephews
-71,AttachLow,Everyone at the coffee shop sympathized with the courier of the florists who were complaining about the weather.,Who complained about the weather?,The courier|The florists,The florists
-72,AttachMulti,"Despite the good press, we didn't really like the commanders of the soldiers who whistle very loudly and for no reason at all.",Who whistles loudly?,The commanders|The soldiers,NA
-49,AttachLow,"In the lobby, Clyde bumped into the chauffeurs of the CEO who is reckless and very unpopular with the company.",Where was Clyde?,In the lobby|At the company's offices,In the lobby
-50,AttachMulti,Edwin has been reading about the sister of the actor who was visiting the resort in Death Valley.,Where was the resort?,The desert|The seaside,The desert
-51,AttachHigh,"From the gallery, Franny observed the nurse of the surgeons who was in charge of the operation currently underway.",Where was Franny?,The gallery|The operating room,The gallery
-55,AttachLow,"On the fishing trip, we laughed at the uncles of the sailor who was confused about the motor on the boat.",Who got confused?,The uncles|The sailor,The sailor
-56,AttachMulti,"At trial, we scrutinized the prisoner of the FBI agent who was lying about the incident at the casino.",Who lied?,The prisoner|The FBI agent,NA
-57,AttachHigh,"During the demonstration, someone photographed the soldier of the lieutenants who was camouflaged and hiding in the trees.",Who hid in the trees?,The soldier|The lieutenants,The soldier
-61,AttachLow,No one quite knew how to respond to the buddy of the janitors who burp without excusing themselves.,Did everyone excuse themselves?,Yes|No,No
-62,AttachMulti,The cunning Wally outmaneuvered the henchmen of the villains who often fail to carry out the plot.,Do the plots always succeed?,Yes|No,No
-63,AttachHigh,"Down at the pub, Ollie gossiped about the daughters of the nurse who were at church last Sunday in grimy shorts.",Where was Ollie?,A pub|A church,A pub
-67,AttachLow,"At the summit, Ursula warmly greeted the advisor of the tycoons who snowboard in Aspen in January.",Who snowboards?,The advisor|The tycoons,The tycoons
-68,AttachMulti,Rosalina testified against the detectives of the senators who were caught spying on his colleagues.,Who got caught spying?,The detectives|The senators,NA
-69,AttachHigh,"Before the exhibition, Silas telephoned the friends of the bodybuilder who write fan fiction about Batman.",Who writes fan fiction?,The friends|The bodybuilder,The friends
-52,AttachLow,Gerald introduced himself to the nieces of the billionaire who sails vintage yachts around the Vineyard.,What kind of yachts were sailed?,Old ones|Contemporary ones,Old ones
-53,AttachMulti,"At the potluck, Marcus chatted with the aunt of the nun who bakes sugar cookies with cute designs.",What kind of cookies were they?,Oatmeal cookies|Sugar cookies,Sugar cookies
-54,AttachHigh,"During the budget negotiation, Janet charmed the assistant of the executives who decides almost everything in secret.",What was the venue?,A casual party|A business meeting,A business meeting
-58,AttachLow,Karl recognized the hostages of the pirate who was on TV this morning on the local news.,Who was on TV this morning?,The hostages|The pirate,The pirate
-59,AttachMulti,"During the play, we all heckled the murderer of the prince who was disguised as a peasant from nearby Trosselheim.",Who dressed as a peasant?,The murderer|The prince,NA
-60,AttachHigh,"At the charity show, Noreen nodded to the sidekick of the actors who was juggling sharp knives and glass bottles.",Who juggled sharp knives?,The sidekick|The actors,The sidekick
-64,AttachLow,From the lounge everyone could see the pilot of the millionaires who were distrusted by everyone at the company.,Who could everyone see?,Pilots|Millionaires,Pilots
-65,AttachMulti,On the news they showed the accomplices of the thieves who were indicted for stealing the Mona Lisa.,Where did they show the accomplices?,A documentary|The news,The news
-66,AttachHigh,Everyone at the party groaned at the bodyguards of the diva who smoke clove cigarettes constantly.,What type of cigarettes are smoked?,Menthol|Clove,Clove
-70,AttachLow,"At her orientation, Tamara recently met the nephew of the professors who paint beautiful portraits of local celebrities.",Who paints portraits?,The nephew|The professors,The professors
-71,AttachMulti,Everyone at the coffee shop sympathized with the couriers of the florists who were complaining about the weather.,Who complained about the weather?,The couriers|The florists,NA
-72,AttachHigh,"Despite the good press, we didn't really like the commanders of the soldier who whistle very loudly and for no reason at all.",Who whistles loudly?,The commanders|The soldier,The commanders
-3,UNAGREE,"When the magician moves, the cards disappears mysteriously from his assistant's hand.",Do the cards ever disappear?,Yes|No,Yes
-8,UNAGREE,"When the lecturer stops, her audiences needs several minutes to reflect on the content.",Does the lecturer stop her audiences?,Yes|No,No
-10,UNAGREE,"After the worst team loses, the tournaments remains essentially the same for the rest of the year.",Does the loss of the worst team matter to the tournaments?,Yes|No,No
-16,UNAGREE,"Unless the dog attacks, the cats remains relatively tranquil throughout the day.",Do the cats usually remain calm?,Yes|No,Yes
-17,AGREE,"Until the lead architect leaves, the project demands immense patience from the engineers.",Has the lead architect left?,Yes|No,No
-19,AGREE,"Even if the mother calls, her boy continues causing problems with the other kids on the playground.",Does the boy behave himself after his mother calls?,Yes|No,No
-21,AGREE,"Once the head surgeon begins, the operation achieves incredible results given the risks involved.",Is the operation successful?,Yes|No,Yes
-23,AGREE,"After the producer starts, the audition separates mediocre actors from talented ones.",Do some actors perform better than others at the auditions?,Yes|No,Yes
-6,AGREE,"After the esteemed reviewer reads, the book gains more attention due to his glowing praise.",Does the esteemed reviewer like the book?,Yes|No,Yes
-8,AGREE,"When the lecturer stops, her audience needs several minutes to reflect on the content.",Does the lecturer stop her audience?,Yes|No,No
-12,UNAGREE,"When the supervisor works, the shifts seems unnecessarily stressful on a Friday night.",Does the supervisor sometimes work on a Friday night?,Yes|No,Yes
-16,AGREE,"Unless the dog attacks, the cat remains relatively tranquil throughout the day.",Does the cat usually remain calm?,Yes|No,Yes
-17,UNAGREE,"Until the lead architect leaves, the projects demands immense patience from the engineers.",Has the lead architect left?,Yes|No,No
-19,UNAGREE,"Even if the mother calls, her boys continues causing problems with the other kids on the playground.",Do the boys behave themselves after their mother calls?,Yes|No,No
-21,UNAGREE,"Once the head surgeon begins, the operations achieves incredible results given the risks involved.",Are the operations successful?,Yes|No,Yes
-1,UNAGREE,"If the supervisor changes, the schedules deserves further inspection by the rest of the staff.",Do the schedules ever deserve closer inspection?,Yes|No,Yes
-3,AGREE,"When the magician moves, the card disappears mysteriously from his assistant's hand.",Does the card ever disappear?,Yes|No,Yes
-10,AGREE,"After the worst team loses, the tournament remains essentially the same for the rest of the year.",Does the loss of the worst team matter to the tournament?,Yes|No,No
-12,AGREE,"When the supervisor works, the shift seems unnecessarily stressful on a Friday night.",Does the supervisor sometimes work on a Friday night?,Yes|No,Yes
-20,UNAGREE,"After the tutor stops, the students starts working independently on the questions.",Does the tutor stop the students?,Yes|No,No
-23,UNAGREE,"After the producer starts, the auditions separates mediocre actors from talented ones.",Do some actors perform better than others at the audition?,Yes|No,Yes
-1,AGREE,"If the supervisor changes, the schedule deserves further inspection by the rest of the staff.",Does the schedule ever deserve closer inspection?,Yes|No,Yes
-7,UNAGREE,"Whenever the nurse calls, the doctors stops working immediately to check on the patient.",Does the nurse call the patient?,Yes|No,No
-6,UNAGREE,"After the esteemed reviewer reads, the books gains more attention due to his glowing praise.",Does the esteemed reviewer like the books?,Yes|No,Yes
-7,AGREE,"Whenever the nurse calls, the doctor stops working immediately to check on the patient.",Does the nurse call the patient?,Yes|No,No
-14,UNAGREE,"After the diplomat signs, the agreements creates another border conflict as a side effect.",Do the agreements lead to peace?,Yes|No,No
-15,UNAGREE,"Whenever the reporter moves, the cameras requires constant adjustment from the director.",Does the director move the camera?,Yes|No,Yes
-20,AGREE,"After the tutor stops, the student starts working independently on the questions.",Does the tutor stop the student?,Yes|No,No
-24,UNAGREE,"However hard the scientist works, his experiments produces smaller amounts of alcohol than expected.",Do the experiments produce excessive alcohol?,Yes|No,No
-14,AGREE,"After the diplomat signs, the agreement creates another border conflict as a side effect.",Does the agreement lead to peace?,Yes|No,No
-15,AGREE,"Whenever the reporter moves, the camera requires constant adjustment from the director.",Does the director move the camera?,Yes|No,Yes
-24,AGREE,"However hard the scientist works, his experiment produces smaller amounts of alcohol than expected.",Does the experiment produce excessive alcohol?,Yes|No,No
-5,UNAGREE,"Whenever the lawyer leaves, his clients appears increasingly uncomfortable in the courtroom.",Do the clients always look comfortable in the courtroom?,Yes|No,No
-5,AGREE,"Whenever the lawyer leaves, his client appears increasingly uncomfortable in the courtroom.",Does the client always look comfortable in the courtroom?,Yes|No,No
-9,UNAGREE,"When the actress begins, the scenes fails dramatically despite the months she spent rehearsing.",Did the actress rehearse extensively?,Yes|No,Yes
-9,AGREE,"When the actress begins, the scene fails dramatically despite the months she spent rehearsing.",Did the actress rehearse extensively?,Yes|No,Yes
+item_id,text,condition_id,grammaticality,audio_file,duration
+1,Who were we recently talking with about this?,wh,G,audio/item1_wh.wav,2.85
+1,Who were we recently talking about this with?,wh_fronted,G,audio/item1_wh_fronted.wav,2.925
+1,Who were we recently talking about with this?,wh_fronted_inverted,V,audio/item1_wh_fronted_inverted.wav,2.825
+1,Who were we recently talking with this about?,wh_inverted,V,audio/item1_wh_inverted.wav,2.8
+1,Were we recently talking with him about this?,aux,G,audio/item1_aux.wav,2.875
+1,Were we recently talking about this with him?,aux_fronted,G,audio/item1_aux_fronted.wav,2.8
+1,Were we recently talking about him with this?,aux_fronted_inverted,V,audio/item1_aux_fronted_inverted.wav,2.825
+1,Were we recently talking with this about him?,aux_inverted,V,audio/item1_aux_inverted.wav,2.825
+2,What did you come up with in the bathroom?,wh,G,audio/item2_wh.wav,2.325
+2,What did you come up in the bathroom with?,wh_fronted,G,audio/item2_wh_fronted.wav,2.4
+2,What did you come up in with the bathroom?,wh_fronted_inverted,V,audio/item2_wh_fronted_inverted.wav,2.375
+2,What did you come up with the bathroom in?,wh_inverted,V,audio/item2_wh_inverted.wav,2.375
+2,Did you come up with the proof in the bathroom?,aux,G,audio/item2_aux.wav,2.725
+2,Did you come up in the bathroom with the proof?,aux_fronted,G,audio/item2_aux_fronted.wav,2.7
+2,Did you come up in the proof with the bathroom?,aux_fronted_inverted,V,audio/item2_aux_fronted_inverted.wav,2.6
+2,Did you come up with the bathroom in the proof?,aux_inverted,V,audio/item2_aux_inverted.wav,2.7
+3,Who did you talk to about the problem?,wh,G,audio/item3_wh.wav,2.475
+3,Who did you talk about the problem to?,wh_fronted,G,audio/item3_wh_fronted.wav,2.55
+3,Who did you talk about to the problem?,wh_fronted_inverted,V,audio/item3_wh_fronted_inverted.wav,2.425
+3,Who did you talk to the problem about?,wh_inverted,V,audio/item3_wh_inverted.wav,2.5
+3,Did you talk to your dad about the problem?,aux,G,audio/item3_aux.wav,2.65
+3,Did you talk about the problem to your dad?,aux_fronted,G,audio/item3_aux_fronted.wav,2.65
+3,Did you talk about your dad to the problem?,aux_fronted_inverted,V,audio/item3_aux_fronted_inverted.wav,2.625
+3,Did you talk to the problem about your dad?,aux_inverted,V,audio/item3_aux_inverted.wav,2.725
+4,Who did you argue with over the bill?,wh,G,audio/item4_wh.wav,2.35
+4,Who did you argue over the bill with?,wh_fronted,G,audio/item4_wh_fronted.wav,2.4
+4,Who did you argue over with the bill?,wh_fronted_inverted,V,audio/item4_wh_fronted_inverted.wav,2.35
+4,Who did you argue with the bill over?,wh_inverted,V,audio/item4_wh_inverted.wav,2.475
+4,Did you argue with your roommate over the bill?,aux,G,audio/item4_aux.wav,2.825
+4,Did you argue over the bill with your roommate?,aux_fronted,G,audio/item4_aux_fronted.wav,2.8
+4,Did you argue over your roommate with the bill?,aux_fronted_inverted,V,audio/item4_aux_fronted_inverted.wav,2.775
+4,Did you argue with the bill over your roommate?,aux_inverted,V,audio/item4_aux_inverted.wav,2.825
+5,Who did you apologize to for the mistake?,wh,G,audio/item5_wh.wav,2.725
+5,Who did you apologize for the mistake to?,wh_fronted,G,audio/item5_wh_fronted.wav,2.775
+5,Who did you apologize for to the mistake?,wh_fronted_inverted,V,audio/item5_wh_fronted_inverted.wav,2.7
+5,Who did you apologize to the mistake for?,wh_inverted,V,audio/item5_wh_inverted.wav,2.8
+5,Did you apologize to your boss for the mistake?,aux,G,audio/item5_aux.wav,2.925
+5,Did you apologize for the mistake to your boss?,aux_fronted,G,audio/item5_aux_fronted.wav,2.975
+5,Did you apologize for your boss to the mistake?,aux_fronted_inverted,V,audio/item5_aux_fronted_inverted.wav,3.0
+5,Did you apologize to the mistake for your boss?,aux_inverted,V,audio/item5_aux_inverted.wav,2.9
+6,What are you going to dress up as for Halloween?,wh,G,audio/item6_wh.wav,2.7
+6,What are you going to dress up for Halloween as?,wh_fronted,G,audio/item6_wh_fronted.wav,2.7
+6,What are you going to dress up for as Halloween?,wh_fronted_inverted,V,audio/item6_wh_fronted_inverted.wav,2.6
+6,What are you going to dress up as Halloween for?,wh_inverted,V,audio/item6_wh_inverted.wav,2.7
+6,Are you going to dress up as something for Halloween?,aux,G,audio/item6_aux.wav,3.075
+6,Are you going to dress up for Halloween as something?,aux_fronted,G,audio/item6_aux_fronted.wav,2.975
+6,Are you going to dress up for something as Halloween?,aux_fronted_inverted,V,audio/item6_aux_fronted_inverted.wav,2.875
+6,Are you going to dress up as Halloween for something?,aux_inverted,V,audio/item6_aux_inverted.wav,3.1
+7,Who were you talking to on the phone?,wh,G,audio/item7_wh.wav,2.375
+7,Who were you talking on the phone to?,wh_fronted,G,audio/item7_wh_fronted.wav,2.3
+7,Who were you talking on to the phone?,wh_fronted_inverted,V,audio/item7_wh_fronted_inverted.wav,2.325
+7,Who were you talking to the phone on?,wh_inverted,V,audio/item7_wh_inverted.wav,2.4
+7,Were you talking to him on the phone?,aux,G,audio/item7_aux.wav,2.3
+7,Were you talking on the phone to him?,aux_fronted,G,audio/item7_aux_fronted.wav,2.375
+7,Were you talking on him to the phone?,aux_fronted_inverted,V,audio/item7_aux_fronted_inverted.wav,2.325
+7,Were you talking to the phone on him?,aux_inverted,V,audio/item7_aux_inverted.wav,2.375
+8,What are you sad about in life?,wh,G,audio/item8_wh.wav,2.025
+8,What are you sad in life about?,wh_fronted,G,audio/item8_wh_fronted.wav,2.05
+8,What are you sad in about life?,wh_fronted_inverted,V,audio/item8_wh_fronted_inverted.wav,2.05
+8,What are you sad about life in?,wh_inverted,V,audio/item8_wh_inverted.wav,2.125
+8,Are you sad about something in life?,aux,G,audio/item8_aux.wav,2.275
+8,Are you sad in life about something?,aux_fronted,G,audio/item8_aux_fronted.wav,2.4
+8,Are you sad in something about life?,aux_fronted_inverted,V,audio/item8_aux_fronted_inverted.wav,2.375
+8,Are you sad about life in something?,aux_inverted,V,audio/item8_aux_inverted.wav,2.4
+9,What do you dream about at night?,wh,G,audio/item9_wh.wav,2.0
+9,What do you dream at night about?,wh_fronted,G,audio/item9_wh_fronted.wav,1.975
+9,What do you dream at about night?,wh_fronted_inverted,V,audio/item9_wh_fronted_inverted.wav,2.15
+9,What do you dream about night at?,wh_inverted,V,audio/item9_wh_inverted.wav,2.075
+9,Do you dream about it at night?,aux,G,audio/item9_aux.wav,1.95
+9,Do you dream at night about it?,aux_fronted,G,audio/item9_aux_fronted.wav,2.05
+9,Do you dream at it about night?,aux_fronted_inverted,V,audio/item9_aux_fronted_inverted.wav,2.125
+9,Do you dream about night at it?,aux_inverted,V,audio/item9_aux_inverted.wav,2.1
+10,Who did you give that book to for Christmas?,wh,G,audio/item10_wh.wav,2.675
+10,Who did you give that book for Christmas to?,wh_fronted,G,audio/item10_wh_fronted.wav,2.775
+10,Who did you give that book for to Christmas?,wh_fronted_inverted,V,audio/item10_wh_fronted_inverted.wav,2.7
+10,Who did you give that book to Christmas for?,wh_inverted,V,audio/item10_wh_inverted.wav,2.775
+10,Did you give that book to her for Christmas?,aux,G,audio/item10_aux.wav,2.725
+10,Did you give that book for Christmas to her?,aux_fronted,G,audio/item10_aux_fronted.wav,2.675
+10,Did you give that book for her to Christmas?,aux_fronted_inverted,V,audio/item10_aux_fronted_inverted.wav,2.7
+10,Did you give that book to Christmas for her?,aux_inverted,V,audio/item10_aux_inverted.wav,2.725
+11,What did the manager meet with investors about?,wh,G,audio/item11_wh.wav,3.0
+11,What did the manager meet about with inverstors?,wh_fronted,G,audio/item11_wh_fronted.wav,3.125
+11,What did the manager meet with about investors?,wh_fronted_inverted,V,audio/item11_wh_fronted_inverted.wav,3.075
+11,What did the manager meet about investors with?,wh_inverted,V,audio/item11_wh_inverted.wav,3.075
+11,Did the manager meet with investors about a merger?,aux,G,audio/item11_aux.wav,3.425
+11,Did the manager meet about a merger with investors?,aux_fronted,G,audio/item11_aux_fronted.wav,3.425
+11,Did the manager meet about investors with a merger?,aux_fronted_inverted,V,audio/item11_aux_fronted_inverted.wav,3.45
+11,Did the manager meet with a merger about investors?,aux_inverted,V,audio/item11_aux_inverted.wav,3.55
+12,Who did you travel with during the break?,wh,G,audio/item12_wh.wav,2.55
+12,Who did you travel during the break with?,wh_fronted,G,audio/item12_wh_fronted.wav,2.475
+12,Who did you travel during with the break?,wh_fronted_inverted,V,audio/item12_wh_fronted_inverted.wav,2.575
+12,Who did you travel with the break during?,wh_inverted,V,audio/item12_wh_inverted.wav,2.45
+12,Did you travel with your sister during the break?,aux,G,audio/item12_aux.wav,2.925
+12,Did you travel during the break with your sister?,aux_fronted,G,audio/item12_aux_fronted.wav,2.95
+12,Did you travel during your sister with the break?,aux_fronted_inverted,V,audio/item12_aux_fronted_inverted.wav,2.975
+12,Did you travel with the break during your sister?,aux_inverted,V,audio/item12_aux_inverted.wav,2.925
+13,What were you collaborating on with your friend?,wh,G,audio/item13_wh.wav,2.675
+13,What were you collaborating with your friend on?,wh_fronted,G,audio/item13_wh_fronted.wav,2.65
+13,What were you collaborating with on your friend?,wh_fronted_inverted,V,audio/item13_wh_fronted_inverted.wav,2.575
+13,What were you collaborating on your friend with?,wh_inverted,V,audio/item13_wh_inverted.wav,2.625
+13,Did you collaborate on the project with your friend?,aux,G,audio/item13_aux.wav,3.075
+13,Did you collaborate with your friend on the project?,aux_fronted,G,audio/item13_aux_fronted.wav,3.025
+13,Did you collaborate with the project on your friend?,aux_fronted_inverted,V,audio/item13_aux_fronted_inverted.wav,3.075
+13,Did you collaborate on your friend with the project?,aux_inverted,V,audio/item13_aux_inverted.wav,3.075
+14,What were you debating about with them?,wh,G,audio/item14_wh.wav,2.325
+14,What were you debating with them about?,wh_fronted,G,audio/item14_wh_fronted.wav,2.325
+14,What were you debating with about them?,wh_fronted_inverted,V,audio/item14_wh_fronted_inverted.wav,2.3
+14,What were you debating about them with?,wh_inverted,V,audio/item14_wh_inverted.wav,2.35
+14,Were you debating about it with them?,aux,G,audio/item14_aux.wav,2.375
+14,Were you debating with them about it?,aux_fronted,G,audio/item14_aux_fronted.wav,2.325
+14,Were you debating with it about them?,aux_fronted_inverted,V,audio/item14_aux_fronted_inverted.wav,2.375
+14,Were you debating about them with it?,aux_inverted,V,audio/item14_aux_inverted.wav,2.4
+15,When are you traveling until with John?,wh,G,audio/item15_wh.wav,2.45
+15,When are you traveling with John until?,wh_fronted,G,audio/item15_wh_fronted.wav,2.55
+15,When are you traveling with until John?,wh_fronted_inverted,V,audio/item15_wh_fronted_inverted.wav,2.5
+15,When are you traveling until John with?,wh_inverted,V,audio/item15_wh_inverted.wav,2.5
+15,Are you traveling until Sunday with John?,aux,G,audio/item15_aux.wav,2.875
+15,Are you traveling with John until Sunday?,aux_fronted,G,audio/item15_aux_fronted.wav,2.725
+15,Are you traveling with Sunday until John?,aux_fronted_inverted,V,audio/item15_aux_fronted_inverted.wav,2.75
+15,Are you traveling until John with Sunday?,aux_inverted,V,audio/item15_aux_inverted.wav,2.9
+16,What is she playing with in the treehouse?,wh,G,audio/item16_wh.wav,2.325
+16,What is she playing in the treehouse with?,wh_fronted,G,audio/item16_wh_fronted.wav,2.4
+16,What is she playing in with the treehouse?,wh_fronted_inverted,V,audio/item16_wh_fronted_inverted.wav,2.325
+16,What is she playing with the treehouse in?,wh_inverted,V,audio/item16_wh_inverted.wav,2.4
+16,Is she playing with a doll in the treehouse?,aux,G,audio/item16_aux.wav,2.675
+16,Is she playing in the treehouse with a doll?,aux_fronted,G,audio/item16_aux_fronted.wav,2.575
+16,Is she playing in a doll with the treehouse?,aux_fronted_inverted,V,audio/item16_aux_fronted_inverted.wav,2.6
+16,Is she playing with the treehouse in a doll?,aux_inverted,V,audio/item16_aux_inverted.wav,2.55
+17,What was she listening to until midnight?,wh,G,audio/item17_wh.wav,2.4
+17,What was she listening until midnight to?,wh_fronted,G,audio/item17_wh_fronted.wav,2.75
+17,What was she listening until to midnight?,wh_fronted_inverted,V,audio/item17_wh_fronted_inverted.wav,2.675
+17,What was she listening to midnight until?,wh_inverted,V,audio/item17_wh_inverted.wav,2.5
+17,Was she listening to Mitski until midnight?,aux,G,audio/item17_aux.wav,2.85
+17,Was she listening until midnight to Mitski?,aux_fronted,G,audio/item17_aux_fronted.wav,3.05
+17,Was she listening until Mitski to midnight?,aux_fronted_inverted,V,audio/item17_aux_fronted_inverted.wav,3.025
+17,Was she listening to midnight unil Mitski?,aux_inverted,V,audio/item17_aux_inverted.wav,2.8
+18,What are dogs better at than cats?,wh,G,audio/item18_wh.wav,2.35
+18,What are dogs better than cats at?,wh_fronted,G,audio/item18_wh_fronted.wav,2.275
+18,What are dogs better than at cats?,wh_fronted_inverted,V,audio/item18_wh_fronted_inverted.wav,2.25
+18,What are dogs better at cats than?,wh_inverted,V,audio/item18_wh_inverted.wav,2.275
+18,Are dogs better at running than cats?,aux,G,audio/item18_aux.wav,2.475
+18,Are dogs better than cats at running?,aux_fronted,G,audio/item18_aux_fronted.wav,2.5
+18,Are dogs better than running at cats?,aux_fronted_inverted,V,audio/item18_aux_fronted_inverted.wav,2.45
+18,Are dogs better at cats than running?,aux_inverted,V,audio/item18_aux_inverted.wav,2.475
+19,Where did you decide to go to with her?,wh,G,audio/item19_wh.wav,2.45
+19,Where did you decide to go with her to?,wh_fronted,G,audio/item19_wh_fronted.wav,2.45
+19,Where did you decide to go with to her?,wh_fronted_inverted,V,audio/item19_wh_fronted_inverted.wav,2.425
+19,Where did you decide to go to her with?,wh_inverted,V,audio/item19_wh_inverted.wav,2.4
+19,Did you decide to go to the park with her?,aux,G,audio/item19_aux.wav,2.625
+19,Did you decide to go with her to the park?,aux_fronted,G,audio/item19_aux_fronted.wav,2.6
+19,Did you decide to go with the park to her?,aux_fronted_inverted,V,audio/item19_aux_fronted_inverted.wav,2.675
+19,Did you decide to go to her with the park?,aux_inverted,V,audio/item19_aux_inverted.wav,2.625
+20,Who did Alice talk to after dinner?,wh,G,audio/item20_wh.wav,2.4
+20,Who did Alice talk after dinner to?,wh_fronted,G,audio/item20_wh_fronted.wav,2.45
+20,Who did Alice talk after to dinner?,wh_fronted_inverted,V,audio/item20_wh_fronted_inverted.wav,2.425
+20,Who did Alice talk to dinner after?,wh_inverted,V,audio/item20_wh_inverted.wav,2.425
+20,Did Alice talk to her crush after dinner?,aux,G,audio/item20_aux.wav,2.7
+20,Did Alice talk after dinner to her crush?,aux_fronted,G,audio/item20_aux_fronted.wav,2.725
+20,Did Alice talk after her crush to dinner?,aux_fronted_inverted,V,audio/item20_aux_fronted_inverted.wav,2.775
+20,Did Alice talk to dinner after her crush?,aux_inverted,V,audio/item20_aux_inverted.wav,2.7
+21,What did the bus collide with during the storm?,wh,G,audio/item21_wh.wav,2.675
+21,What did the bus collide during the storm with?,wh_fronted,G,audio/item21_wh_fronted.wav,2.725
+21,What did the bus collide during with the storm?,wh_fronted_inverted,V,audio/item21_wh_fronted_inverted.wav,2.7
+21,What did the bus collide with the storm during?,wh_inverted,V,audio/item21_wh_inverted.wav,2.7
+21,Did the bus collide with something during the storm?,aux,G,audio/item21_aux.wav,2.95
+21,Did the bus collide during the storm with something?,aux_fronted,G,audio/item21_aux_fronted.wav,2.975
+21,Did the bus collide during something with the storm?,aux_fronted_inverted,V,audio/item21_aux_fronted_inverted.wav,2.925
+21,Did the bus collide with the storm during something?,aux_inverted,V,audio/item21_aux_inverted.wav,3.05
+22,What were you searching for during the lecture?,wh,G,audio/item22_wh.wav,2.575
+22,What were you searching during the lecture for?,wh_fronted,G,audio/item22_wh_fronted.wav,2.6
+22,What were you searching during for the lecture?,wh_fronted_inverted,V,audio/item22_wh_fronted_inverted.wav,2.625
+22,What were you searching for the lecture during?,wh_inverted,V,audio/item22_wh_inverted.wav,2.5
+22,Were you searching for your notes during the lecture?,aux,G,audio/item22_aux.wav,2.9
+22,Were you searching during the lecture for your notes?,aux_fronted,G,audio/item22_aux_fronted.wav,2.85
+22,Were you searching during your notes for the lecture?,aux_fronted_inverted,V,audio/item22_aux_fronted_inverted.wav,2.925
+22,Were you searching for the lecture during your notes?,aux_inverted,V,audio/item22_aux_inverted.wav,2.875
+23,Who was the actor laughing at in this scene?,wh,G,audio/item23_wh.wav,2.675
+23,Who was the actor laughing in this scene at?,wh_fronted,G,audio/item23_wh_fronted.wav,2.625
+23,Who was the actor laughing in at this scene?,wh_fronted_inverted,V,audio/item23_wh_fronted_inverted.wav,2.65
+23,Whoe was the actor laughing at this scene in?,wh_inverted,V,audio/item23_wh_inverted.wav,2.75
+23,Was the actor laughing at someone in this scene?,aux,G,audio/item23_aux.wav,2.8
+23,Was the actor laughing in this scene at someone?,aux_fronted,G,audio/item23_aux_fronted.wav,2.85
+23,Was the actor laughing in someone at this scene?,aux_fronted_inverted,V,audio/item23_aux_fronted_inverted.wav,2.975
+23,Was the actor laughing at this scene in someone?,aux_inverted,V,audio/item23_aux_inverted.wav,3.025
+24,Who were you waiting for outside the restaurant?,wh,G,audio/item24_wh.wav,2.85
+24,Who were you waiting outside the restaurant for?,wh_fronted,G,audio/item24_wh_fronted.wav,2.775
+24,Who were you waiting outside for the restaurant?,wh_fronted_inverted,V,audio/item24_wh_fronted_inverted.wav,2.825
+24,Who were you waiting for the restaurant outside?,wh_inverted,V,audio/item24_wh_inverted.wav,2.9
+24,Were you waiting for me outside the restaurant?,aux,G,audio/item24_aux.wav,2.85
+24,Were you waiting outside the restaurant for me?,aux_fronted,G,audio/item24_aux_fronted.wav,2.775
+24,Were you waiting outside me for the restaurant?,aux_fronted_inverted,V,audio/item24_aux_fronted_inverted.wav,2.775
+24,Were you waiting for the restaurant outside me?,aux_inverted,V,audio/item24_aux_inverted.wav,2.85
+25,Who did you consult with about the diagnosis?,wh,G,audio/item25_wh.wav,3.1
+25,Who did you consult about the diagnosis with?,wh_fronted,G,audio/item25_wh_fronted.wav,3.25
+25,Who did you consult about with the diagnosis?,wh_fronted_inverted,V,audio/item25_wh_fronted_inverted.wav,3.2
+25,Who did you consul with the diagnosis about?,wh_inverted,V,audio/item25_wh_inverted.wav,3.175
+25,Did you consult with the doctor about the diagnosis?,aux,G,audio/item25_aux.wav,3.525
+25,Did you consult about the diagnosis with the doctor?,aux_fronted,G,audio/item25_aux_fronted.wav,3.625
+25,Did you consult about the doctor with the diagnosis?,aux_fronted_inverted,V,audio/item25_aux_fronted_inverted.wav,3.475
+25,Did you consult with the diagnosis about the doctor?,aux_inverted,V,audio/item25_aux_inverted.wav,3.675
+26,Who did Emma confide in about her divorce?,wh,G,audio/item26_wh.wav,3.0
+26,Who did Emma confide about her divorce in?,wh_fronted,G,audio/item26_wh_fronted.wav,2.975
+26,Who did Emma confide about in her divorce?,wh_fronted_inverted,V,audio/item26_wh_fronted_inverted.wav,2.95
+26,Who did Emma confide in her divorce about?,wh_inverted,V,audio/item26_wh_inverted.wav,3.0
+26,Did Emma confide in her therapist about her divorce?,aux,G,audio/item26_aux.wav,3.5
+26,Did Emma confide about her divorce in her therapist?,aux_fronted,G,audio/item26_aux_fronted.wav,3.55
+26,Did Emma confide about her therapist in her divorce?,aux_fronted_inverted,V,audio/item26_aux_fronted_inverted.wav,3.475
+26,Did Emma confide in her divorce about her therapist?,aux_inverted,V,audio/item26_aux_inverted.wav,3.625
+27,What did the student interfere with during the experiment?,wh,G,audio/item27_wh.wav,3.275
+27,What did the student interfere during the experiment with?,wh_fronted,G,audio/item27_wh_fronted.wav,3.3
+27,What did the student interfere during with the experiment?,wh_fronted_inverted,V,audio/item27_wh_fronted_inverted.wav,3.3
+27,What did the student interfere with the experiment during?,wh_inverted,V,audio/item27_wh_inverted.wav,3.325
+27,Did the student interfere with his equipment during the experiment?,aux,G,audio/item27_aux.wav,3.9
+27,Did the student interfere during the experiment with his equipment?,aux_fronted,G,audio/item27_aux_fronted.wav,3.95
+27,Did the student interfere with the experiment during his equipment?,aux_fronted_inverted,V,audio/item27_aux_fronted_inverted.wav,3.95
+27,Did the student interfere during his equipment with the experiment?,aux_inverted,V,audio/item27_aux_inverted.wav,4.1
+28,Where did you end up at on your date?,wh,G,audio/item28_wh.wav,2.25
+28,Where did you end up on your date at?,wh_fronted,G,audio/item28_wh_fronted.wav,2.25
+28,Where did you end up on at your date?,wh_fronted_inverted,V,audio/item28_wh_fronted_inverted.wav,2.225
+28,Where did you end up at your date on?,wh_inverted,V,audio/item28_wh_inverted.wav,2.275
+28,Did you end up at the bar on your date?,aux,G,audio/item28_aux.wav,2.45
+28,Did you end up on your date at the bar?,aux_fronted,G,audio/item28_aux_fronted.wav,2.5
+28,Did you end up on the bar at your date?,aux_fronted_inverted,V,audio/item28_aux_fronted_inverted.wav,2.45
+28,Did you end up at your date on the bar?,aux_inverted,V,audio/item28_aux_inverted.wav,2.45
+29,What was he thinking about in his room?,wh,G,audio/item29_wh.wav,2.35
+29,What was he thinking in his room about?,wh_fronted,G,audio/item29_wh_fronted.wav,2.275
+29,What was he thinking in about his room?,wh_fronted_inverted,V,audio/item29_wh_fronted_inverted.wav,2.45
+29,What was he thinking about his room in?,wh_inverted,V,audio/item29_wh_inverted.wav,2.4
+29,Was he thinking about jobs in his room?,aux,G,audio/item29_aux.wav,2.6
+29,Was he thinking in his room about jobs?,aux_fronted,G,audio/item29_aux_fronted.wav,2.5
+29,Was he thinking in jobs about his room?,aux_fronted_inverted,V,audio/item29_aux_fronted_inverted.wav,2.65
+29,Was he thinking about his room in jobs?,aux_inverted,V,audio/item29_aux_inverted.wav,2.625
+30,What did she get up to during the night?,wh,G,audio/item30_wh.wav,2.275
+30,What did she get up during the night to?,wh_fronted,G,audio/item30_wh_fronted.wav,2.35
+30,What did she get up during to the night?,wh_fronted_inverted,V,audio/item30_wh_fronted_inverted.wav,2.375
+30,What did she get up to the night during?,wh_inverted,V,audio/item30_wh_inverted.wav,2.275
+30,Did she get up to no good during the night?,aux,G,audio/item30_aux.wav,2.5
+30,Did she get up during the night to no good?,aux_fronted,G,audio/item30_aux_fronted.wav,2.55
+30,Did she get up during no good to the night?,aux_fronted_inverted,V,audio/item30_aux_fronted_inverted.wav,2.5
+30,Did she get up to the night during no good?,aux_inverted,V,audio/item30_aux_inverted.wav,2.55
+31,What did she complain about at work?,wh,,audio/item31_wh.wav,2.325
+31,What did she complain at work about?,wh_fronted,,audio/item31_wh_fronted.wav,2.3
+31,What did she complain about work at?,wh_fronted_inverted,,audio/item31_wh_fronted_inverted.wav,2.35
+31,What did she complain at about work?,wh_inverted,,audio/item31_wh_inverted.wav,2.5
+31,Did she complain about her salary at work?,aux,,audio/item31_aux.wav,2.875
+31,Did she complain at work about her salary?,aux_fronted,,audio/item31_aux_fronted.wav,2.775
+31,Did she complain about work at her salary?,aux_fronted_inverted,,audio/item31_aux_fronted_inverted.wav,2.825
+31,Did she complain at her salary about work?,aux_inverted,,audio/item31_aux_inverted.wav,2.875
+32,What did they agree on in the meeting?,wh,,audio/item32_wh.wav,2.225
+32,What did they agree in the meeting on?,wh_fronted,,audio/item32_wh_fronted.wav,2.25
+32,What did they agree on the meeting in?,wh_fronted_inverted,,audio/item32_wh_fronted_inverted.wav,2.35
+32,What did they agree in on the meeting?,wh_inverted,,audio/item32_wh_inverted.wav,2.175
+32,Did they agree on a price in the meeting?,aux,,audio/item32_aux.wav,2.475
+32,Did they agree in the meeting on a price?,aux_fronted,,audio/item32_aux_fronted.wav,2.425
+32,Did they agree on the meeting in a price?,aux_fronted_inverted,,audio/item32_aux_fronted_inverted.wav,2.475
+32,Did they agree in a price on the meeting?,aux_inverted,,audio/item32_aux_inverted.wav,2.55
+33,Who was she staring at through the window?,wh,,audio/item33_wh.wav,2.525
+33,Who was she staring through the window at?,wh_fronted,,audio/item33_wh_fronted.wav,2.5
+33,Who was she staring at the window through?,wh_fronted_inverted,,audio/item33_wh_fronted_inverted.wav,2.425
+33,Who was she staring through at the window?,wh_inverted,,audio/item33_wh_inverted.wav,2.425
+33,Was she staring at the gardener through the window?,aux,,audio/item33_aux.wav,2.85
+33,Was she staring through the window at the gardener?,aux_fronted,,audio/item33_aux_fronted.wav,2.925
+33,Was she staring at the window through the gardener?,aux_fronted_inverted,,audio/item33_aux_fronted_inverted.wav,2.875
+33,Was she staring through the gardener at the window?,aux_inverted,,audio/item33_aux_inverted.wav,2.925
+34,What did he object to at the hearing?,wh,,audio/item34_wh.wav,2.2
+34,What did he object at the hearing to?,wh_fronted,,audio/item34_wh_fronted.wav,2.35
+34,What did he object to the hearing at?,wh_fronted_inverted,,audio/item34_wh_fronted_inverted.wav,2.275
+34,What did he object at to the hearing?,wh_inverted,,audio/item34_wh_inverted.wav,2.25
+34,Did he object to the proposal at the hearing?,aux,,audio/item34_aux.wav,2.8
+34,Did he object at the hearing to the proposal?,aux_fronted,,audio/item34_aux_fronted.wav,2.85
+34,Did he object to the hearing at the proposal?,aux_fronted_inverted,,audio/item34_aux_fronted_inverted.wav,2.825
+34,Did he object at the proposal to the hearing?,aux_inverted,,audio/item34_aux_inverted.wav,2.85
+35,Who did the director disagree with about the budget?,wh,,audio/item35_wh.wav,3.4
+35,Who did the director disagree about the budget with?,wh_fronted,,audio/item35_wh_fronted.wav,3.425
+35,Who did the director disagree with the budget about?,wh_fronted_inverted,,audio/item35_wh_fronted_inverted.wav,3.4
+35,Who did the director disagree about with the budget?,wh_inverted,,audio/item35_wh_inverted.wav,3.425
+35,Did the director disagree with the producer about the budget?,aux,,audio/item35_aux.wav,3.875
+35,Did the director disagree about the budget with the producer?,aux_fronted,,audio/item35_aux_fronted.wav,3.9
+35,Did the director disagree with the budget about the producer?,aux_fronted_inverted,,audio/item35_aux_fronted_inverted.wav,3.95
+35,Did the director disagree about the producer with the budget?,aux_inverted,,audio/item35_aux_inverted.wav,3.85
