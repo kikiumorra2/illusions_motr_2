@@ -333,33 +333,41 @@
         about it.
       </p>
     
-      <h3>Question 1: Grammatical correctness</h3>
+        
+        In this study, you will listen to some sentences. <b>Feel free to go back and re-listen to any part of the sentence</b> by dragging the audio player. 
+        Take as much time as you need on any sentence — there is no rush! 
+        When you are done reading, click the <b>Done Reading</b> button.
+      </p>
+      </div>
+
+      
+       <p>
+        After listening to each sentence, you will be asked two questions about it.
+      </p>
+      
+   
     
-      <p>
+      <p> <b>Question 1: Grammatical correctness. </b>
         How grammatically correct does the sentence sound in English?
         Focus only on grammar, not on whether the sentence makes sense.
         A sentence can be grammatically correct even if it describes something strange or impossible.
       </p>
     
-
+      
     
-      <h3>Question 2: Plausibility</h3>
-    
-      <p>
+      <p><b>Question 2: Plausibility. </b>
         How likely is the situation described in the sentence to happen in real life?
         Focus only on whether the situation is realistic or understandable, not on whether the sentence is grammatically correct.
       </p>
     
-  
-      <p>
+    
+     <p>
         For example, "The purple elephant sings in the kitchen" describes an implausible situation,
         even though the sentence is grammatically correct.
-      </p>
-      <p>
+      
         In contrast, "The students walks to school" describes a plausible situation,
         even though the sentence is grammatically incorrect.
-      </p>
-      <p>
+     
         Finally, "The spoon on under purple bent" is both grammatically incorrect and the situation
         it describes is unclear/implausible.
       </p>
