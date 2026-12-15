@@ -142,7 +142,7 @@
           </p>
       
           <div class="scale-labels">
-            <span>Not at all grammatical</span>
+            <span>Not grammatical at all</span>
             <span>Completely grammatical</span>
           </div>
       
