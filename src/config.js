@@ -6,10 +6,10 @@
  */
 export default {
   // Recorded in every data row as `Experiment`. Use a short, unique slug per experiment.
-  experimentName: "illusions_motr_403",
+  experimentName: "illusions_motr_pilot_407",
 
   // Completion code shown on the final screen. Must match completionUrl in magpie.config.js.
-  completionCode: "C1PJFKND", 
+  completionCode: "CVHSLNM3", 
 
   // Which list to use when the URL has no ?LIST_ID=N parameter.
   // "random" picks uniformly among materials/lists/list_*.csv; a number picks that list.
