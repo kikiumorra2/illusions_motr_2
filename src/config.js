@@ -19,7 +19,7 @@ export default {
   nPractice: 2,
 
   // nomber of fillers from matrials/fillers.csv to appear in total in the experiment
-  nFillers: 35,
+  nFillers: 40,
 
   // Number of fillers (taken from the top of materials/fillers.csv) that are always shown
   // first, unshuffled, so participants warm up on easy sentences.
