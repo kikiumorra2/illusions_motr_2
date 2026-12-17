@@ -473,7 +473,8 @@ export default {
   mounted() {
     // Pre-fill the participant ID when the study is launched from Prolific.
     const pid = new URLSearchParams(window.location.search).get("PROLIFIC_PID");
-    if (pid) this.$magpie.measurements.SubjectID = pid;
+  
+    this.$set(this.$magpie.measurements, "SubjectID", pid || "");
   },
   methods: {
     consent() {
